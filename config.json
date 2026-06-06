@@ -1,0 +1,12 @@
+{
+  "userSettings": {
+    "globalPermissionGrants": {
+      "allow": [
+        "unsandboxed(Start-Process)",
+        "unsandboxed(explorer.exe)"
+      ]
+    },
+    "themeMode": "THEME_MODE_DARK",
+    "useAiCredits": false
+  }
+}
